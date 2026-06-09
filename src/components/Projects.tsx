@@ -2,6 +2,7 @@ import { DynamicFrameLayout } from './ui/dynamic-frame-layout'
 import aiAssistance from '@/assets/ScreenShots/AI-Assistance.png'
 import healthDashboard from '@/assets/ScreenShots/Health_Care_Dashboard.png'
 import ciCd from '@/assets/ScreenShots/CD_Accessibility.png'
+import website from '@/assets/ScreenShots/portfolio-website.png'
 
 const FRAME_DEFAULTS = {
   corner: '',
@@ -40,7 +41,7 @@ const projectFrames = [
   },
   {
     id: 4,
-    image: '',
+    image: website,
     title: 'Portfolio Website',
     link: 'https://rubinahuria.com/',
     defaultPos: { x: 4, y: 4, w: 4, h: 4 },
